@@ -1,40 +1,21 @@
 # sagalibdb
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A library of Saga data for machine learning and data analysis.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Features
-- Provides a comprehensive dataset of Saga legends and stories
-- Supports various data formats including JSON and CSV
-- Includes rich metadata such as character information and plot summaries
-- Designed for use in natural language processing and text mining applications
+**Live demo**: https://code4fukui.github.io/sagalibdb/
 
-## Requirements
-- Python 3.6 or higher
+## Technology Stack
 
-## Usage
-To install and use the sagalibdb library:
 
-1. Clone the repository:
-   ```
-   git clone https://github.com/your-username/sagalibdb.git
-   ```
-2. Navigate to the project directory:
-   ```
-   cd sagalibdb
-   ```
-3. Install the required dependencies:
-   ```
-   pip install -r requirements.txt
-   ```
-4. Import the library and start exploring the Saga data:
-   ```python
-   import sagalibdb
-   data = sagalibdb.load_data()
-   ```
+## Installation & Setup
 
-## Data / API
-The sagalibdb library provides access to a curated dataset of Saga legends and stories. The data is sourced from various open-source repositories and is available in multiple formats.
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/sagalibdb/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
